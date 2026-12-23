@@ -73,23 +73,23 @@ Expected chat objects have `id`, `user_id`, `title`, and `created_at`. Expected 
 
 ```text
 .
-├── index.html
-├── package.json
-├── vite.config.ts
-├── tailwind.config.js
-├── .env.example
-└── src/
-    ├── main.tsx                 # React root
-    ├── App.tsx                  # Auth gate, sidebar + thread layout
-    ├── index.css                # Tailwind entry
-    ├── components/
-    │   ├── Login.tsx            # Google sign-in screen
-    │   ├── ChatSidebar.tsx      # Chat list, new chat, logout
-    │   └── ChatInterface.tsx    # Message list and composer
-    ├── contexts/
-    │   └── AuthContext.tsx      # Google provider, token state, login/logout
-    └── services/
-        └── api.ts               # REST client for chats and messages
+|-- index.html
+|-- package.json
+|-- vite.config.ts
+|-- tailwind.config.js
+|-- .env.example
+`-- src/
+    |-- main.tsx                 # React root
+    |-- App.tsx                  # Auth gate, sidebar + thread layout
+    |-- index.css                # Tailwind entry
+    |-- components/
+    |   |-- Login.tsx            # Google sign-in screen
+    |   |-- ChatSidebar.tsx      # Chat list, new chat, logout
+    |   `-- ChatInterface.tsx    # Message list and composer
+    |-- contexts/
+    |   `-- AuthContext.tsx      # Google provider, token state, login/logout
+    `-- services/
+        `-- api.ts               # REST client for chats and messages
 ```
 
 ## Getting started
